@@ -29,6 +29,7 @@ public class Ball : MonoBehaviour
         }
     }
 
+
     void StickToCircle(Transform circle)
     {
         isStuck = true;
