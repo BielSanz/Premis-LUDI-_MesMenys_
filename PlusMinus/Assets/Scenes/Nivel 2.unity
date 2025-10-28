@@ -251,8 +251,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98f757f97f6efff4f915c43ca81267ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  ballPrefab: {fileID: 3463015498250814103, guid: daa8a36e99012e942a7f76bc70e90a7c, type: 3}
+  projectilePrefab: {fileID: 3463015498250814103, guid: daa8a36e99012e942a7f76bc70e90a7c, type: 3}
   shootPoint: {fileID: 1191621979}
+  shootForce: 12
+  cooldown: 0.1
 --- !u!4 &321983266
 Transform:
   m_ObjectHideFlags: 0
@@ -294,16 +296,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 573095681}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: 0.7056324, w: 0.70857805}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 185851981}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 89.761}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 167, y: 35.6}
+  m_AnchoredPosition: {x: 156, y: 59}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &573095683
@@ -436,17 +438,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea887c0587914074eb8c5c6b54cea9b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  segment1Text: {fileID: 0}
+  segment2Text: {fileID: 0}
+  result1: 5
+  result2: 6
+  segment1Target: 5
+  segment2Target: 6
+  segment1HitsText: {fileID: 0}
+  segment2HitsText: {fileID: 0}
   rotationSpeed: 50
-  circleSprite: {fileID: 0}
-  equationCanvas: {fileID: 0}
-  equation1TMP: {fileID: 0}
-  equation2TMP: {fileID: 0}
-  answer1: 5
-  answer2: 6
   segment1Start: 0
   segment1End: 180
   segment2Start: 180
   segment2End: 360
+  spriteAngleOffset: 90
 --- !u!4 &715662010
 Transform:
   m_ObjectHideFlags: 0
@@ -827,16 +832,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1985591062}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0.7017411, w: 0.712432}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 185851981}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -89.134}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 164, y: -47.1}
+  m_AnchoredPosition: {x: 156, y: -57}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1985591064
@@ -924,7 +929,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 96.99948, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
