@@ -1,5 +1,7 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class MathCircle : MonoBehaviour
 {
@@ -41,5 +43,12 @@ public class MathCircle : MonoBehaviour
         
 
         GetComponent<RotatingCircle>().enabled = false;
+        
+        StartCoroutine(ReturnToMenu());
+    }
+    IEnumerator ReturnToMenu()
+    {
+        yield return new WaitForSeconds(1.5f);
+        SceneManager.LoadScene("MenuScene");
     }
 }

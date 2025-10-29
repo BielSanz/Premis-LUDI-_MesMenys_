@@ -20,6 +20,12 @@ public class Ball : MonoBehaviour
         if (collision.collider.CompareTag("Circle"))
         {
             StickToCircle(collision.collider.transform);
+
+            MathCircleLevel2 circle = collision.gameObject.GetComponent<MathCircleLevel2>();
+            if (circle != null)
+            {
+                circle.RegisterHit(transform.position);
+            }
         }
 
         else if (collision.collider.CompareTag("Ball"))

@@ -294,17 +294,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 573095681}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: 0.7068718, w: -0.7073418}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 185851981}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -89.962}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 167, y: 35.6}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 56.5, y: -8}
+  m_SizeDelta: {x: 87.49, y: 47.34}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &573095683
 MonoBehaviour:
@@ -436,17 +436,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea887c0587914074eb8c5c6b54cea9b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  segment1Text: {fileID: 0}
+  segment2Text: {fileID: 0}
+  result1: 3
+  result2: 5
+  segment1Target: 3
+  segment2Target: 5
+  segment1HitsText: {fileID: 0}
+  segment2HitsText: {fileID: 0}
   rotationSpeed: 50
-  circleSprite: {fileID: 0}
-  equationCanvas: {fileID: 0}
-  equation1TMP: {fileID: 0}
-  equation2TMP: {fileID: 0}
-  answer1: 5
-  answer2: 6
   segment1Start: 0
   segment1End: 180
   segment2Start: 180
   segment2End: 360
+  spriteAngleOffset: 90
 --- !u!4 &715662010
 Transform:
   m_ObjectHideFlags: 0
@@ -727,7 +730,7 @@ GameObject:
   - component: {fileID: 1615179382}
   m_Layer: 0
   m_Name: Circle
-  m_TagString: Untagged
+  m_TagString: Circle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -827,17 +830,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1985591062}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: 0.7078562, w: 0.7063566}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 185851981}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90.122}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 164, y: -47.1}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 157.1, y: -2.5}
+  m_SizeDelta: {x: 90.485, y: 45.34}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1985591064
 MonoBehaviour:
@@ -859,7 +862,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 4 + 2
+  m_text: 4 - 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
