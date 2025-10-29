@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Menu
+  m_text: "Men\xFA"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2491,8 +2491,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -851.365, y: 456}
-  m_SizeDelta: {x: 133.08, y: 87.2049}
+  m_AnchoredPosition: {x: -851.365, y: 440.2987}
+  m_SizeDelta: {x: 133.08, y: 118.6075}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1999084904
 MonoBehaviour:
@@ -2570,7 +2570,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 649223268058989734, guid: 7811051453eb6e844bb993a6355bca50, type: 3}
+  m_Sprite: {fileID: 4830477079142243889, guid: fd3dddc22048b8e4584d223bf42c3567, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
