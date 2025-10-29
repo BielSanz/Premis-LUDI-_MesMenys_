@@ -29,7 +29,7 @@ public class MenuManager : MonoBehaviour
 
     public void OnPlayPressed()
     {
-        SceneManager.LoadScene("MainScene");
+        SceneManager.LoadScene("Level1");
     }
 
     public void OnSettingsPressed()
