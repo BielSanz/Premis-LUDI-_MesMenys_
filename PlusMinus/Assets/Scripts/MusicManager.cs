@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class MusicManager : MonoBehaviour
 {
-    public static MusicManager Instance; // Para acceder desde cualquier script
+    public static MusicManager Instance; 
     private AudioSource audioSource;
 
     void Awake()
@@ -22,14 +22,14 @@ public class MusicManager : MonoBehaviour
 
         audioSource.loop = true;
         audioSource.playOnAwake = true;
-        audioSource.volume = PlayerPrefs.GetFloat("MusicVolume", 0.5f); // Cargar volumen guardado
+        audioSource.volume = PlayerPrefs.GetFloat("MusicVolume", 0.5f); 
         audioSource.Play();
     }
 
     public void SetVolume(float volume)
     {
         audioSource.volume = volume;
-        PlayerPrefs.SetFloat("MusicVolume", volume); // Guardar volumen
+        PlayerPrefs.SetFloat("MusicVolume", volume); 
     }
 
     public float GetVolume()

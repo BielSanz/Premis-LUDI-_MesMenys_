@@ -6,20 +6,20 @@ using TMPro;
 public class MathCircleLevel2 : MonoBehaviour
 {
     [Header("Segmentos y cálculos")]
-    public TextMeshPro segment1Text;   // Texto del cálculo superior (ej. "2 + 3")
-    public TextMeshPro segment2Text;   // Texto del cálculo inferior (ej. "2 + 2")
+    public TextMeshPro segment1Text;
+    public TextMeshPro segment2Text;
 
     [Header("Resultados y objetivos")]
-    public int segment1Target = 5;   // cuántas bolas necesita el segmento 1
-    public int segment2Target = 4;   // cuántas bolas necesita el segmento 2
+    public int segment1Target = 5;
+    public int segment2Target = 4;
 
     [Header("Textos de progreso (opcional)")]
     public TextMeshPro segment1HitsText;
     public TextMeshPro segment2HitsText;
 
     [Header("UI Resultado")]
-    public GameObject completedTextObject; // objeto UI que muestra "COMPLETADO" (inactivo por defecto)
-    public GameObject errorTextObject;     // objeto UI que muestra "CÁLCULO ERRÓNEO" (inactivo por defecto)
+    public GameObject completedTextObject;
+    public GameObject errorTextObject;
 
     [Header("Rotación del círculo")]
     public float rotationSpeed = 60f;
@@ -59,7 +59,7 @@ public class MathCircleLevel2 : MonoBehaviour
             transform.Rotate(0f, 0f, rotationSpeed * Time.deltaTime);
     }
 
-    // Utilidad: reconoce ángulos que cruzan 0°
+
     bool AngleInRange(float angle, float start, float end)
     {
         angle = (angle + 360f) % 360f;
@@ -75,7 +75,7 @@ public class MathCircleLevel2 : MonoBehaviour
     // Llamar desde el proyectil al impactar
     public void RegisterHit(Vector2 hitPosition)
     {
-        if (completed || calculationError) return; // ya terminado o error, ignorar nuevos impactos
+        if (completed || calculationError) return;
 
         Vector2 dir = hitPosition - (Vector2)transform.position;
         float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
@@ -86,21 +86,21 @@ public class MathCircleLevel2 : MonoBehaviour
         Debug.DrawRay(transform.position, dir.normalized * 3f, Color.red, 2f);
         Debug.Log($"Ángulo real: {angle:F1}° — ajustado: {adjustedAngle:F1}°");
 
-        // Si impacta en segmento 1
+       
         if (AngleInRange(adjustedAngle, segment1Start, segment1End))
         {
             hitsSegment1++;
             UpdateSegmentText(segment1HitsText, hitsSegment1, segment1Target);
             Debug.Log($"Segmento 1 hit: {hitsSegment1}/{segment1Target}");
 
-            // Si supera el objetivo -> cálculo erróneo (pierde inmediatamente)
+          
             if (hitsSegment1 > segment1Target)
             {
                 CalculationError("segmento 1");
                 return;
             }
         }
-        // Si impacta en segmento 2
+    
         else if (AngleInRange(adjustedAngle, segment2Start, segment2End))
         {
             hitsSegment2++;
@@ -118,7 +118,7 @@ public class MathCircleLevel2 : MonoBehaviour
             Debug.Log($"Fuera de segmentos — ángulo ajustado: {adjustedAngle:F1}°");
         }
 
-        // Tras registrar, comprobar si ambos han alcanzado sus objetivos (== o >=)
+
         CheckCompletion();
     }
 
@@ -138,7 +138,7 @@ public class MathCircleLevel2 : MonoBehaviour
             if (completedTextObject != null)
                 completedTextObject.SetActive(true);
 
-            // Si quieres volver al menú automáticamente:
+ 
             StartCoroutine(ReturnToMenuAfterDelay());
         }
     }
@@ -164,7 +164,7 @@ public class MathCircleLevel2 : MonoBehaviour
     IEnumerator ReturnToMenuAfterDelay()
     {
         yield return new WaitForSeconds(endDelay);
-        // Cambia "Menu" por el nombre exacto de tu escena de menú en Build Settings
+
         SceneManager.LoadScene("MenuScene");
     }
 }

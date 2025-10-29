@@ -38,8 +38,8 @@ public class MathCircle : MonoBehaviour
     void CompleteCircle()
     {
         isComplete = true;
-        Debug.Log("¡Círculo completo!");
-        equationText.text = "¡Completado!";
+        Debug.Log("¡Cercle complet!");
+        equationText.text = "¡Completat!";
         
 
         GetComponent<RotatingCircle>().enabled = false;
