@@ -372,6 +372,7 @@ GameObject:
   - component: {fileID: 213559583}
   - component: {fileID: 213559582}
   - component: {fileID: 213559581}
+  - component: {fileID: 213559584}
   m_Layer: 5
   m_Name: Button (1)
   m_TagString: Untagged
@@ -493,6 +494,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 213559579}
   m_CullTransparentMesh: 1
+--- !u!114 &213559584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213559579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d650aefb0654b4bb918fa70566c4f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &230917650
 GameObject:
   m_ObjectHideFlags: 0
@@ -655,6 +668,7 @@ GameObject:
   - component: {fileID: 424415510}
   - component: {fileID: 424415509}
   - component: {fileID: 424415508}
+  - component: {fileID: 424415511}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -776,6 +790,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 424415506}
   m_CullTransparentMesh: 1
+--- !u!114 &424415511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424415506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d650aefb0654b4bb918fa70566c4f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &456198742
 GameObject:
   m_ObjectHideFlags: 0
@@ -1712,6 +1738,7 @@ GameObject:
   - component: {fileID: 1326120025}
   - component: {fileID: 1326120024}
   - component: {fileID: 1326120023}
+  - component: {fileID: 1326120026}
   m_Layer: 5
   m_Name: Button (2)
   m_TagString: Untagged
@@ -1833,6 +1860,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1326120021}
   m_CullTransparentMesh: 1
+--- !u!114 &1326120026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326120021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d650aefb0654b4bb918fa70566c4f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1335673281
 GameObject:
   m_ObjectHideFlags: 0
@@ -2555,6 +2594,7 @@ GameObject:
   - component: {fileID: 1999084906}
   - component: {fileID: 1999084905}
   - component: {fileID: 1999084904}
+  - component: {fileID: 1999084907}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -2675,6 +2715,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1999084902}
   m_CullTransparentMesh: 1
+--- !u!114 &1999084907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1999084902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d650aefb0654b4bb918fa70566c4f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
