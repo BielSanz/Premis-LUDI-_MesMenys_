@@ -165,6 +165,6 @@ public class MathCircleLevel2 : MonoBehaviour
     {
         yield return new WaitForSeconds(endDelay);
 
-        SceneManager.LoadScene("MenuScene");
+        SceneManager.LoadScene("Level3");
     }
 }

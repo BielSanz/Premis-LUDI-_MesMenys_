@@ -49,6 +49,6 @@ public class MathCircle : MonoBehaviour
     IEnumerator ReturnToMenu()
     {
         yield return new WaitForSeconds(1.5f);
-        SceneManager.LoadScene("MenuScene");
+        SceneManager.LoadScene("Level2");
     }
 }
